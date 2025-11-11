@@ -1,0 +1,5 @@
+{
+  "name": "Ocularysis AI",
+  "description": "An AI-powered tool for ophthalmologists to upload and analyze ophthalmic images (OCT, Visual Field, ONH, etc.) using Gemini, generating detailed diagnostic reports.",
+  "requestFramePermissions": []
+}
